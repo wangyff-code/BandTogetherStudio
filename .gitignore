@@ -1,0 +1,10 @@
+release/
+dist/
+node_modules/
+.build/
+__pycache__/
+*.py[cod]
+*.bts.json
+.env*
+BandTogetherStudio-AI/
+backup/
