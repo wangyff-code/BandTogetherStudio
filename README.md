@@ -4,7 +4,7 @@
 
 ## Windows x64 快速开始
 
-1. 打开本仓库的 **Releases**，在最新版本的 **Assets** 中下载以 **-Portable.exe** 结尾的文件。若选择 win64.zip，请完整解压并保留 _internal 目录。
+1. 打开本仓库的 **Releases**，在最新版本的 **Assets** 中下载以 **-Portable.exe** 结尾的文件。[直接下载 v1.4.0 单文件版](https://github.com/wangyff-code/BandTogetherStudio/releases/download/v1.4.0/BandTogetherStudio-1.4.0-win64-Portable.exe)
 2. 启动程序，点击空白时间轴上的「试听 Harbour Lights」，试用小提琴与萨克斯二重奏。
 3. 按[制曲指南](docs/使用说明.md)导入自己的音轨并导出。游戏内读取这两种乐器的动作谱需要 Band Together 0.8.4 或更新版本。
 
