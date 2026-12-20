@@ -23,3 +23,13 @@ pwsh -File ./Build.ps1
 ## 第三方组件
 
 模型实现的许可见 [ai/models/LICENSE](ai/models/LICENSE)。发行包包含第三方组件说明与 [FFmpeg 相关 GPL 文本](docs/GPL-3.0.txt)。模型来源和使用说明见制曲指南。
+
+## 开源许可
+
+本项目原创源代码（包括构建和测试脚本）采用 [Zero-Clause BSD（0BSD）](LICENSE)。允许商用、修改和再分发，无需署名，也无需公开修改后的源码。
+
+此授权不涵盖图片、音频、模型权重或第三方组件。ai/models 下的第三方代码保留其 MIT 许可。分发包含 FFmpeg 的程序时，请同时遵守对应构建的 GPL 条款。
+
+## 测试数据
+
+tests 目录包含打包和自检脚本。若本机已安装相应 Mod，自检还会读取 Night Watch 或在临时目录测试 MyGO 工程的副本。仓库和单文件版仅随附 Harbour Lights 示例音轨。
